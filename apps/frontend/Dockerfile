@@ -1,4 +1,5 @@
 FROM node:22-slim AS base
+RUN npm install --global npm@12.2.3
 
 FROM base AS deps
 WORKDIR /app

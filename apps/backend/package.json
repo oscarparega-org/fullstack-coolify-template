@@ -15,18 +15,19 @@
     "db:migrate": "prisma migrate dev"
   },
   "dependencies": {
-    "@hono/node-server": "^1.19.0",
-    "@prisma/client": "6.12.0",
+    "@hono/node-server": "^2.1.11",
+    "@prisma/client": "7.10.1",
     "@template/shared": "*",
-    "better-auth": "1.7.1",
-    "dotenv": "17.2.3",
-    "hono": "^4.9.0"
+    "better-auth": "1.7.28",
+    "dotenv": "18.0.10",
+    "hono": "^4.13.23",
+    "@prisma/adapter-pg": "7.10.1"
   },
   "devDependencies": {
-    "@types/node": "^22.18.0",
-    "prisma": "6.12.0",
-    "tsx": "^4.20.0",
-    "typescript": "^5.9.0",
-    "vitest": "3.2.7"
+    "@types/node": "^22.20.7",
+    "prisma": "7.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "vitest": "5.1.2"
   }
 }

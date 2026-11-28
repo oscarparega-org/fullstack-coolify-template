@@ -67,7 +67,12 @@ If wildcard DNS is unavailable, create the two derived DNS records before rerunn
 
 ## Run locally
 
-Requirements: Node 22.20+, npm 10.9+, and Docker with Compose.
+Requirements: Node 22.23.5+, npm 12.2.3+, and Docker with Compose.
+
+TypeScript stays on 6.0.x until typescript-eslint supports TypeScript 7. Node types
+follow the Node 22 runtime, and Prisma uses the stable 7.x release rather than the
+8.x release candidate. The scoped Effect override supplies the security fix
+missing from Prisma's pinned dependency; review it when upgrading Prisma.
 
 For the closest production-like path:
 

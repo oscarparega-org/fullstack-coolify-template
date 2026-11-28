@@ -1,4 +1,5 @@
 FROM node:22-slim AS base
+RUN npm install --global npm@12.2.3
 RUN apt-get update -y && apt-get install -y openssl && rm -rf /var/lib/apt/lists/*
 
 FROM base AS deps
@@ -22,6 +23,7 @@ WORKDIR /app
 ENV NODE_ENV=production
 COPY --from=build /app/apps/backend/dist ./dist
 COPY --from=build /app/apps/backend/prisma ./prisma
+COPY --from=build /app/apps/backend/prisma.config.ts ./prisma.config.ts
 COPY --from=build /app/apps/backend/package.json ./package.json
 COPY --from=build /app/node_modules ./node_modules
 # npm may keep packages with workspace-specific optional peers here instead of
